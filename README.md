@@ -1,16 +1,48 @@
-## Hi there 👋
+# 👋 Hi, I'm mleye404
 
-<!--
-**Mleye404/Mleye404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 M1 Software Engineering & AI (MILIA)
+🔐 Cybersecurity • Networks • Systems
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About
+
+Focused on building secure and reliable infrastructures.
+Interested in cybersecurity, system hardening and network architecture.
+Hands-on learner — I build, test and secure real environments.
+
+---
+
+## 🛠️ Skills
+
+🔐 **Cybersecurity**
+
+* pfSense, Firewall, VPN
+* Network segmentation
+* Linux hardening
+
+🌐 **Systems & Networks**
+
+* DHCP, DNS, Apache, FTP
+* Linux administration
+
+📊 **Monitoring**
+
+* Zabbix
+* Log analysis
+
+💻 **Programming**
+
+* Python, C, SQL
+
+---
+
+## ⚡ Goal
+
+Become a Cybersecurity & Network Engineer
+
+---
+
+## 📫 Contact
+
+📧 [misterleye1@gmail.com](mailto:misterleye1@gmail.com)
