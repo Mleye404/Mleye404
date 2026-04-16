@@ -1,4 +1,4 @@
-# 👋 Hi, I'm mleye404
+# 👋 Hi, I'm MLEYE
 
 🎓 M1 Software Engineering & AI (MILIA)
 🔐 Cybersecurity • Networks • Systems
