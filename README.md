@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-I'm a Master's student in Software Engineering & Artificial Intelligence with a strong background in Networks, Systems and Cybersecurity.
+I'm a Master's student in Software Engineering & Artificial Intelligence with a background in Networks, Systems and Cybersecurity.
 
 I enjoy designing scalable software, building data pipelines, developing intelligent applications and securing IT infrastructures.
 
