@@ -57,7 +57,7 @@ Une plateforme interactive pour explorer et visualiser des cyberattaques, avec d
 
 **Web & Backend**
 
-![React](https://img.shields.io/badge/React-26231C?style=for-the-badge&logo=react&logoColor=FFC72C) ![FastAPI](https://img.shields.io/badge/FastAPI-26231C?style=for-the-badge&logo=fastapi&logoColor=FFC72C) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-26231C?style=for-the-badge&logo=springboot&logoColor=FFC72C) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-26231C?style=for-the-badge&logo=postgresql&logoColor=FFC72C)
+![React](https://img.shields.io/badge/React-26231C?style=for-the-badge&logo=react&logoColor=FFC72C) ![FastAPI](https://img.shields.io/badge/FastAPI-26231C?style=for-the-badge&logo=fastapi&logoColor=FFC72C) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-26231C?style=for-the-badge&logo=springboot&logoColor=FFC72C) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-26231C?style=for-the-badge&logo=postgresql&logoColor=FFC72C) ![Angular](https://img.shields.io/badge/Angular-26231C?style=for-the-badge&logo=angular&logoColor=FFC72C) ![Django](https://img.shields.io/badge/Django-26231C?style=for-the-badge&logo=django&logoColor=FFC72C)
 
 **Systems & Security**
 
