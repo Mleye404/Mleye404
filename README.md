@@ -47,13 +47,15 @@ Une plateforme interactive pour explorer et visualiser des cyberattaques, avec d
 
 ## Skills
 
+
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-26231C?style=for-the-badge&logo=python&logoColor=FF6B2C) ![Java](https://img.shields.io/badge/Java-26231C?style=for-the-badge&logo=openjdk&logoColor=FF6B2C) ![JavaScript](https://img.shields.io/badge/JavaScript-26231C?style=for-the-badge&logo=javascript&logoColor=FF6B2C) ![SQL](https://img.shields.io/badge/SQL-26231C?style=for-the-badge) ![C](https://img.shields.io/badge/C-26231C?style=for-the-badge&logo=c&logoColor=FF6B2C)
+![Python](https://img.shields.io/badge/Python-26231C?style=for-the-badge&logo=python&logoColor=FF6B2C) ![Java](https://img.shields.io/badge/Java-26231C?style=for-the-badge&logo=openjdk&logoColor=FF6B2C) ![JavaScript](https://img.shields.io/badge/JavaScript-26231C?style=for-the-badge&logo=javascript&logoColor=FF6B2C) ![SQL](https://img.shields.io/badge/SQL-26231C?style=for-the-badge) ![C](https://img.shields.io/badge/C-26231C?style=for-the-badge&logo=c&logoColor=FF6B2C) 
 
 **Data & AI**
 
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-26231C?style=for-the-badge&logo=apachespark&logoColor=1FC77E) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-26231C?style=for-the-badge&logo=apachekafka&logoColor=1FC77E) ![Pandas](https://img.shields.io/badge/Pandas-26231C?style=for-the-badge&logo=pandas&logoColor=1FC77E) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-26231C?style=for-the-badge&logo=scikitlearn&logoColor=1FC77E) ![PyTorch](https://img.shields.io/badge/PyTorch-26231C?style=for-the-badge&logo=pytorch&logoColor=1FC77E)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-26231C?style=for-the-badge&logo=apachespark&logoColor=1FC77E) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-26231C?style=for-the-badge&logo=apachekafka&logoColor=1FC77E) ![Pandas](https://img.shields.io/badge/Pandas-26231C?style=for-the-badge&logo=pandas&logoColor=1FC77E) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-26231C?style=for-the-badge&logo=scikitlearn&logoColor=1FC77E) ![PyTorch](https://img.shields.io/badge/PyTorch-26231C?style=for-the-badge&logo=pytorch&logoColor=1FC77E) ![MinIO](https://img.shields.io/badge/MinIO-26231C?style=for-the-badge&logo=minio&logoColor=1FC77E) ![Streamlit](https://img.shields.io/badge/Streamlit-26231C?style=for-the-badge&logo=streamlit&logoColor=1FC77E)
+
 
 **Web & Backend**
 
